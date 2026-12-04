@@ -90,6 +90,7 @@
             this.BtnEkle.TabIndex = 5;
             this.BtnEkle.Text = "Ekle";
             this.BtnEkle.UseVisualStyleBackColor = true;
+            this.BtnEkle.Click += new System.EventHandler(this.BtnEkle_Click);
             // 
             // BtnSil
             // 
@@ -99,6 +100,7 @@
             this.BtnSil.TabIndex = 6;
             this.BtnSil.Text = "Sil";
             this.BtnSil.UseVisualStyleBackColor = true;
+            this.BtnSil.Click += new System.EventHandler(this.BtnSil_Click);
             // 
             // BtnGüncelle
             // 
@@ -111,10 +113,11 @@
             // 
             // dataGridView1
             // 
+            this.dataGridView1.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Location = new System.Drawing.Point(351, 12);
+            this.dataGridView1.Location = new System.Drawing.Point(279, 12);
             this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.Size = new System.Drawing.Size(630, 150);
+            this.dataGridView1.Size = new System.Drawing.Size(703, 166);
             this.dataGridView1.TabIndex = 8;
             // 
             // Form1

@@ -19,8 +19,27 @@ namespace EntityProjeUygulama
         DbEntityUrunEntities db = new DbEntityUrunEntities();
         private void BtnListele_Click(object sender, EventArgs e)
         {
-            var katagori = db.TBLKATAGORI.ToList();
-            dataGridView1.DataSource = katagori;
+            var kategori = db.TBLKATAGORI.ToList();
+            dataGridView1.DataSource = kategori;
+        }
+
+        private void BtnEkle_Click(object sender, EventArgs e)
+        {
+            TBLKATAGORI t = new TBLKATAGORI();
+            t.AD = textBox2.Text;
+            db.TBLKATAGORI.Add(t);
+            db.SaveChanges();
+            MessageBox.Show("Ekleme Tamamlandi");
+
+        }
+
+        private void BtnSil_Click(object sender, EventArgs e)
+        {
+            int x = Convert.ToInt32(textBox1.Text);
+            var ktgr = db.TBLKATAGORI.Find(x);
+            db.TBLKATAGORI . Remove(ktgr);
+            db.SaveChanges();
+            MessageBox.Show("Kategori Silme Tamamlandi");
         }
     }
 }
