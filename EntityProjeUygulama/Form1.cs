@@ -30,16 +30,25 @@ namespace EntityProjeUygulama
             db.TBLKATAGORI.Add(t);
             db.SaveChanges();
             MessageBox.Show("Ekleme Tamamlandi");
-
         }
 
         private void BtnSil_Click(object sender, EventArgs e)
         {
             int x = Convert.ToInt32(textBox1.Text);
             var ktgr = db.TBLKATAGORI.Find(x);
-            db.TBLKATAGORI . Remove(ktgr);
+            db.TBLKATAGORI.Remove(ktgr);
             db.SaveChanges();
-            MessageBox.Show("Kategori Silme Tamamlandi");
+            MessageBox.Show("Silme Tamamlandi");
+        }
+
+        private void BtnGüncelle_Click(object sender, EventArgs e)
+        {
+
+            int x = Convert.ToInt32(textBox1.Text);
+            var ktgr = db.TBLKATAGORI.Find(x);
+            ktgr.AD = textBox2.Text;
+            db.SaveChanges();
+            MessageBox.Show("Güncellem Tamamlandı");
         }
     }
 }

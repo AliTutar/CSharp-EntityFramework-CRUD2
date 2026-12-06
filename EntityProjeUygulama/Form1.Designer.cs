@@ -110,6 +110,7 @@
             this.BtnGüncelle.TabIndex = 7;
             this.BtnGüncelle.Text = "Güncelle";
             this.BtnGüncelle.UseVisualStyleBackColor = true;
+            this.BtnGüncelle.Click += new System.EventHandler(this.BtnGüncelle_Click);
             // 
             // dataGridView1
             // 
